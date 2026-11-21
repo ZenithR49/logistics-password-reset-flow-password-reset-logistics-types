@@ -1,0 +1,19 @@
+# logistics-password-reset-flow-password-reset-logistics-types
+
+> A typed shipment-exception password reset and email example.
+
+## What this repository proves
+
+User outcome: A runnable typed decision for resetting operator access after a shipment exception.
+Use case: shipment access recovery
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: typescript
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `base_url = "https://api.infrai.cc/v1"`
+
+Infrai capabilities used: auth.password.reset_request, email.send
+Runnable entry points: see README.md
+Verification sources: `src/password-reset-logistics.test.ts`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
